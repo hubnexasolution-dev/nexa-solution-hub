@@ -1,0 +1,126 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "projects": "Projects",
+    "achievements": "Achievements",
+    "blog": "Blog",
+    "bookMeeting": "Book a meeting",
+    "language": "Language"
+  },
+  "hero": {
+    "eyebrow": "TECHNOLOGY AND BUSINESS SOLUTIONS",
+    "title": "Smart digital solutions for growing businesses",
+    "description": "From websites and mobile apps to SEO, ads and IT consulting, Nexa Solution Hub helps you get found, look professional and work better.",
+    "contact": "Contact us",
+    "bookMeeting": "Book a meeting",
+    "imageAlt": "Nexa Solution Hub digital solutions illustration"
+  },
+  "about": {
+    "eyebrow": "ABOUT NEXA",
+    "title": "Built on real skills, focused on your growth",
+    "description": "[Write 2 or 3 sentences about who Nexa is, what you do and who you help.]",
+    "approach": "[Add one sentence about your approach, such as clear communication, fair prices and reliable delivery.]",
+    "download": "Download company profile",
+    "imageAlt": "Nexa team or workspace"
+  },
+  "services": {
+    "eyebrow": "OUR SERVICES",
+    "title": "Everything your business needs online",
+    "software": "Software and Data",
+    "softwareItems": [
+      "Web development",
+      "Mobile apps",
+      "Database design and management",
+      "Business systems"
+    ],
+    "marketing": "Digital Marketing",
+    "marketingItems": [
+      "Adding your business to Google",
+      "SEO",
+      "Running ads"
+    ],
+    "support": "Business Support",
+    "supportItems": [
+      "IT consulting",
+      "Virtual assistant"
+    ],
+    "design": "Design",
+    "designItems": [
+      "Product design",
+      "Basic desktop publishing"
+    ]
+  },
+  "projects": {
+    "eyebrow": "PROJECTS",
+    "title": "Work we are proud of",
+    "imageAlt": "Project image placeholder",
+    "categoryWeb": "WEB DEVELOPMENT",
+    "categoryMobile": "MOBILE APP",
+    "categoryDesign": "DESIGN",
+    "name": "[Project name]",
+    "description": "[One line about what you built and the result.]"
+  },
+  "achievements": {
+    "eyebrow": "ACHIEVEMENTS",
+    "title": "Certificates, awards and papers",
+    "description": "The training and recognition behind our work.",
+    "certificate": "CERTIFICATE",
+    "award": "AWARD",
+    "paper": "PAPER",
+    "titlePlaceholder": "[Certificate or document title]",
+    "organizationPlaceholder": "[Issuing organization]",
+    "yearPlaceholder": "[Year]",
+    "viewCertificate": "View certificate",
+    "viewDocument": "View document"
+  },
+  "testimonies": {
+    "eyebrow": "TESTIMONIES",
+    "title": "What clients say",
+    "quotePlaceholder": "[Paste a real client testimony here.]",
+    "clientPlaceholder": "[Client name]",
+    "rolePlaceholder": "[Role, company]"
+  },
+  "blog": {
+    "eyebrow": "BLOG",
+    "title": "Tips and updates",
+    "viewAll": "View all posts",
+    "datePlaceholder": "[Date]",
+    "categoryPlaceholder": "[Category]",
+    "titlePlaceholder": "[Blog post title]",
+    "descriptionPlaceholder": "[Two lines summarising the post.]",
+    "readMore": "Read more"
+  },
+  "booking": {
+    "eyebrow": "BOOK A MEETING",
+    "title": "Let us talk about your project",
+    "description": "Fill in the form and we will reply by email to confirm your appointment.",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "service": "Service",
+    "date": "Preferred date",
+    "timeZone": "Time zone",
+    "message": "Message",
+    "send": "Send booking request",
+    "privacy": "Your information will only be used to respond to your booking request.",
+    "success": "Your booking request has been sent successfully.",
+    "error": "Something went wrong. Please try again.",
+    "rwanda": "Rwanda CAT (UTC+2)",
+    "liberia": "Liberia GMT (UTC+0)",
+    "other": "Other"
+  },
+  "footer": {
+    "description": "Smart digital solutions for growing businesses.",
+    "quickLinks": "Quick links",
+    "followUs": "Follow us",
+    "copyright": "© Nexa Solution Hub. All rights reserved."
+  },
+  "common": {
+    "loading": "Loading...",
+    "english": "English",
+    "french": "French",
+    "kinyarwanda": "Kinyarwanda"
+  }
+}

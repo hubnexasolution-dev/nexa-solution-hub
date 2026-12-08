@@ -1,0 +1,126 @@
+{
+  "nav": {
+    "home": "Ahabanza",
+    "about": "Ibyerekeye",
+    "services": "Serivisi",
+    "projects": "Imishinga",
+    "achievements": "Ibyagezweho",
+    "blog": "Blog",
+    "bookMeeting": "Saba inama",
+    "language": "Ururimi"
+  },
+  "hero": {
+    "eyebrow": "IBISUBIZO BY'IKORANABUHANGA N'UBUCURUZI",
+    "title": "Ibisubizo by'ikoranabuhanga bifasha ubucuruzi gukura",
+    "description": "Kuva ku mbuga za internet na porogaramu za telefoni kugeza kuri SEO, amatangazo no kugisha inama mu ikoranabuhanga, Nexa Solution Hub igufasha kumenyekana, kugaragara neza no gukora neza.",
+    "contact": "Twandikire",
+    "bookMeeting": "Saba inama",
+    "imageAlt": "Ishusho y'ibisubizo by'ikoranabuhanga bya Nexa Solution Hub"
+  },
+  "about": {
+    "eyebrow": "IBYEREKEYE NEXA",
+    "title": "Dushingiye ku bumenyi nyabwo, twibanda ku iterambere ryawe",
+    "description": "[Andika interuro 2 cyangwa 3 zivuga Nexa, ibyo ikora n'abo ifasha.]",
+    "approach": "[Ongeraho interuro ivuga uburyo mukorana, urugero: kuvugana neza, ibiciro biboneye no gutanga serivisi zizewe.]",
+    "download": "Kuramo umwirondoro w'ikigo",
+    "imageAlt": "Itsinda rya Nexa cyangwa aho rikorera"
+  },
+  "services": {
+    "eyebrow": "SERIVISI DUTANGA",
+    "title": "Ibyo ubucuruzi bwawe bukeneye kuri internet",
+    "software": "Porogaramu n'Amakuru",
+    "softwareItems": [
+      "Gukora imbuga za internet",
+      "Porogaramu za telefoni",
+      "Gutunganya no gucunga ububiko bw'amakuru",
+      "Sisitemu z'ubucuruzi"
+    ],
+    "marketing": "Kwamamaza mu Ikoranabuhanga",
+    "marketingItems": [
+      "Kongera ubucuruzi bwawe kuri Google",
+      "SEO",
+      "Gukora amatangazo"
+    ],
+    "support": "Ubufasha mu Bucuruzi",
+    "supportItems": [
+      "Kugisha inama mu ikoranabuhanga",
+      "Umufasha ukorera kuri internet"
+    ],
+    "design": "Igishushanyo",
+    "designItems": [
+      "Gushushanya ibicuruzwa",
+      "Gutegura inyandiko n'ibikoresho byo gusohora"
+    ]
+  },
+  "projects": {
+    "eyebrow": "IMISHINGA",
+    "title": "Imishinga twishimira",
+    "imageAlt": "Ishusho y'umushinga",
+    "categoryWeb": "GUKORA URUBUGA RWA INTERNET",
+    "categoryMobile": "POROGARAMU YA TELEFONI",
+    "categoryDesign": "IGISHUSHANYO",
+    "name": "[Izina ry'umushinga]",
+    "description": "[Interuro imwe ivuga ibyo mwakoze n'ibyagezweho.]"
+  },
+  "achievements": {
+    "eyebrow": "IBYAGEZWEHO",
+    "title": "Impamyabumenyi, ibihembo n'inyandiko",
+    "description": "Amahugurwa n'ibyemezo bishimangira akazi kacu.",
+    "certificate": "IMPAMYABUMENYI",
+    "award": "IGIHEMBO",
+    "paper": "INYANDIKO",
+    "titlePlaceholder": "[Izina ry'impamyabumenyi cyangwa inyandiko]",
+    "organizationPlaceholder": "[Urwego rwayitanze]",
+    "yearPlaceholder": "[Umwaka]",
+    "viewCertificate": "Reba impamyabumenyi",
+    "viewDocument": "Reba inyandiko"
+  },
+  "testimonies": {
+    "eyebrow": "UBUHAMYA",
+    "title": "Ibyo abakiriya bavuga",
+    "quotePlaceholder": "[Shyiramo ubuhamya nyabwo bw'umukiriya.]",
+    "clientPlaceholder": "[Izina ry'umukiriya]",
+    "rolePlaceholder": "[Umwanya, ikigo]"
+  },
+  "blog": {
+    "eyebrow": "BLOG",
+    "title": "Inama n'amakuru",
+    "viewAll": "Reba inyandiko zose",
+    "datePlaceholder": "[Itariki]",
+    "categoryPlaceholder": "[Icyiciro]",
+    "titlePlaceholder": "[Umutwe w'inyandiko]",
+    "descriptionPlaceholder": "[Imirongo ibiri isobanura inyandiko.]",
+    "readMore": "Soma byinshi"
+  },
+  "booking": {
+    "eyebrow": "SABA INAMA",
+    "title": "Reka tuganire ku mushinga wawe",
+    "description": "Uzuza iyi fomu tuzakugarukira kuri email twemeze gahunda y'inama.",
+    "name": "Amazina yose",
+    "email": "Email",
+    "phone": "Telefone",
+    "service": "Serivisi",
+    "date": "Itariki wifuza",
+    "timeZone": "Igihe cy'akarere",
+    "message": "Ubutumwa",
+    "send": "Ohereza ubusabe bw'inama",
+    "privacy": "Amakuru yawe azakoreshwa gusa mu gusubiza ubusabe bwawe bw'inama.",
+    "success": "Ubusabe bwawe bw'inama bwoherejwe neza.",
+    "error": "Habaye ikibazo. Ongera ugerageze.",
+    "rwanda": "Rwanda CAT (UTC+2)",
+    "liberia": "Liberia GMT (UTC+0)",
+    "other": "Ikindi"
+  },
+  "footer": {
+    "description": "Ibisubizo by'ikoranabuhanga bifasha ubucuruzi gukura.",
+    "quickLinks": "Aho wahera",
+    "followUs": "Dukurikire",
+    "copyright": "© Nexa Solution Hub. Uburenganzira bwose burabitswe."
+  },
+  "common": {
+    "loading": "Birimo gutegurwa...",
+    "english": "Icyongereza",
+    "french": "Igifaransa",
+    "kinyarwanda": "Ikinyarwanda"
+  }
+}

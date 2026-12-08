@@ -1,0 +1,126 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "services": "Services",
+    "projects": "Projets",
+    "achievements": "Réalisations",
+    "blog": "Blog",
+    "bookMeeting": "Prendre rendez-vous",
+    "language": "Langue"
+  },
+  "hero": {
+    "eyebrow": "SOLUTIONS TECHNOLOGIQUES ET COMMERCIALES",
+    "title": "Des solutions numériques intelligentes pour les entreprises en croissance",
+    "description": "Des sites web et applications mobiles au référencement, à la publicité et au conseil informatique, Nexa Solution Hub vous aide à être visible, à paraître professionnel et à mieux travailler.",
+    "contact": "Contactez-nous",
+    "bookMeeting": "Prendre rendez-vous",
+    "imageAlt": "Illustration des solutions numériques de Nexa Solution Hub"
+  },
+  "about": {
+    "eyebrow": "À PROPOS DE NEXA",
+    "title": "Fondé sur des compétences réelles, axé sur votre croissance",
+    "description": "[Écrivez 2 ou 3 phrases sur Nexa, ses activités et les personnes que vous accompagnez.]",
+    "approach": "[Ajoutez une phrase sur votre approche, par exemple une communication claire, des prix équitables et un service fiable.]",
+    "download": "Télécharger le profil de l'entreprise",
+    "imageAlt": "Équipe ou espace de travail Nexa"
+  },
+  "services": {
+    "eyebrow": "NOS SERVICES",
+    "title": "Tout ce dont votre entreprise a besoin en ligne",
+    "software": "Logiciels et données",
+    "softwareItems": [
+      "Développement web",
+      "Applications mobiles",
+      "Conception et gestion de bases de données",
+      "Systèmes d'entreprise"
+    ],
+    "marketing": "Marketing numérique",
+    "marketingItems": [
+      "Ajouter votre entreprise sur Google",
+      "Référencement SEO",
+      "Gestion des publicités"
+    ],
+    "support": "Support aux entreprises",
+    "supportItems": [
+      "Conseil informatique",
+      "Assistant virtuel"
+    ],
+    "design": "Design",
+    "designItems": [
+      "Conception de produits",
+      "Publication assistée par ordinateur de base"
+    ]
+  },
+  "projects": {
+    "eyebrow": "PROJETS",
+    "title": "Des réalisations dont nous sommes fiers",
+    "imageAlt": "Image de projet provisoire",
+    "categoryWeb": "DÉVELOPPEMENT WEB",
+    "categoryMobile": "APPLICATION MOBILE",
+    "categoryDesign": "DESIGN",
+    "name": "[Nom du projet]",
+    "description": "[Une phrase sur ce que vous avez réalisé et le résultat.]"
+  },
+  "achievements": {
+    "eyebrow": "RÉALISATIONS",
+    "title": "Certificats, récompenses et publications",
+    "description": "La formation et la reconnaissance qui soutiennent notre travail.",
+    "certificate": "CERTIFICAT",
+    "award": "RÉCOMPENSE",
+    "paper": "PUBLICATION",
+    "titlePlaceholder": "[Titre du certificat ou document]",
+    "organizationPlaceholder": "[Organisme émetteur]",
+    "yearPlaceholder": "[Année]",
+    "viewCertificate": "Voir le certificat",
+    "viewDocument": "Voir le document"
+  },
+  "testimonies": {
+    "eyebrow": "TÉMOIGNAGES",
+    "title": "Ce que disent nos clients",
+    "quotePlaceholder": "[Insérez ici un témoignage réel d'un client.]",
+    "clientPlaceholder": "[Nom du client]",
+    "rolePlaceholder": "[Fonction, entreprise]"
+  },
+  "blog": {
+    "eyebrow": "BLOG",
+    "title": "Conseils et actualités",
+    "viewAll": "Voir tous les articles",
+    "datePlaceholder": "[Date]",
+    "categoryPlaceholder": "[Catégorie]",
+    "titlePlaceholder": "[Titre de l'article]",
+    "descriptionPlaceholder": "[Deux lignes résumant l'article.]",
+    "readMore": "Lire la suite"
+  },
+  "booking": {
+    "eyebrow": "PRENDRE RENDEZ-VOUS",
+    "title": "Parlons de votre projet",
+    "description": "Remplissez le formulaire et nous vous répondrons par e-mail pour confirmer votre rendez-vous.",
+    "name": "Nom complet",
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "service": "Service",
+    "date": "Date souhaitée",
+    "timeZone": "Fuseau horaire",
+    "message": "Message",
+    "send": "Envoyer la demande de rendez-vous",
+    "privacy": "Vos informations seront uniquement utilisées pour répondre à votre demande de rendez-vous.",
+    "success": "Votre demande de rendez-vous a été envoyée avec succès.",
+    "error": "Une erreur s'est produite. Veuillez réessayer.",
+    "rwanda": "Rwanda CAT (UTC+2)",
+    "liberia": "Liberia GMT (UTC+0)",
+    "other": "Autre"
+  },
+  "footer": {
+    "description": "Des solutions numériques intelligentes pour les entreprises en croissance.",
+    "quickLinks": "Liens rapides",
+    "followUs": "Suivez-nous",
+    "copyright": "© Nexa Solution Hub. Tous droits réservés."
+  },
+  "common": {
+    "loading": "Chargement...",
+    "english": "Anglais",
+    "french": "Français",
+    "kinyarwanda": "Kinyarwanda"
+  }
+}
