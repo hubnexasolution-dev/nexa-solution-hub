@@ -1,0 +1,85 @@
+/* Nexa Solution Hub - Brand Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap");
+
+/* Brand Colors */
+:root {
+  --color-primary: #1D4ED8;
+  --color-navy: #0B2A5B;
+  --color-background: #F1F5F9;
+  --color-text: #475569;
+  --color-border: #D9E0EA;
+  --color-white: #FFFFFF;
+
+  /* Brand Fonts */
+  --font-heading: "Lora", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global Styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-text);
+  background-color: var(--color-background);
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  color: var(--color-navy);
+  line-height: 1.3;
+  font-weight: 600;
+}
+
+/* Links */
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+/* Buttons and Inputs */
+button,
+input,
+textarea,
+select {
+  font-family: var(--font-body);
+  font-size: inherit;
+}
+
+/* Accessibility: Keyboard Focus */
+:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+/* Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
