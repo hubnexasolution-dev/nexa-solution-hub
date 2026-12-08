@@ -1,0 +1,17 @@
+:root {
+  /* Brand Colors */
+  --color-primary: #1D4ED8;
+  --color-navy: #0B2A5B;
+  --color-background: #F1F5F9;
+  --color-text: #475569;
+  --color-border: #D9E0EA;
+  --color-white: #FFFFFF;
+
+  /* Typography */
+  --font-heading: "Lora", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+
+  /* Layout */
+  --container-width: 1200px;
+  --section-padding: 64px;
+}
