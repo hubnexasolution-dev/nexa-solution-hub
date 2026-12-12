@@ -1,3 +1,4 @@
+
 {
   "nav": {
     "home": "Home",
@@ -6,121 +7,65 @@
     "projects": "Projects",
     "achievements": "Achievements",
     "blog": "Blog",
-    "bookMeeting": "Book a meeting",
-    "language": "Language"
+    "booking": "Book a consultation"
   },
   "hero": {
-    "eyebrow": "TECHNOLOGY AND BUSINESS SOLUTIONS",
-    "title": "Smart digital solutions for growing businesses",
-    "description": "From websites and mobile apps to SEO, ads and IT consulting, Nexa Solution Hub helps you get found, look professional and work better.",
-    "contact": "Contact us",
-    "bookMeeting": "Book a meeting",
-    "imageAlt": "Nexa Solution Hub digital solutions illustration"
+    "eyebrow": "Digital solutions for modern business",
+    "title": "Digital solutions built for growth.",
+    "description": "Strategy, design, and technology working as one team to deliver websites, brands, and systems that help growing organizations move forward.",
+    "contact": "Contact us"
   },
   "about": {
-    "eyebrow": "ABOUT NEXA",
+    "eyebrow": "About Nexa",
     "title": "Built on real skills, focused on your growth",
-    "description": "[Write 2 or 3 sentences about who Nexa is, what you do and who you help.]",
-    "approach": "[Add one sentence about your approach, such as clear communication, fair prices and reliable delivery.]",
-    "download": "Download company profile",
-    "imageAlt": "Nexa team or workspace"
+    "description": "Nexa Solution Hub provides digital and business solutions to help businesses build a strong online presence, reach more customers, and work more efficiently.",
+    "approach": "We believe in clear communication, fair pricing, and reliable delivery. Our goal is to turn your ideas into practical solutions that support your growth.",
+    "download": "Download company profile"
   },
-  "services": {
-    "eyebrow": "OUR SERVICES",
-    "title": "Everything your business needs online",
-    "software": "Software and Data",
-    "softwareItems": [
-      "Web development",
-      "Mobile apps",
-      "Database design and management",
-      "Business systems"
-    ],
-    "marketing": "Digital Marketing",
-    "marketingItems": [
-      "Adding your business to Google",
-      "SEO",
-      "Running ads"
-    ],
-    "support": "Business Support",
-    "supportItems": [
-      "IT consulting",
-      "Virtual assistant"
-    ],
-    "design": "Design",
-    "designItems": [
-      "Product design",
-      "Basic desktop publishing"
-    ]
-  },
-  "projects": {
-    "eyebrow": "PROJECTS",
-    "title": "Work we are proud of",
-    "imageAlt": "Project image placeholder",
-    "categoryWeb": "WEB DEVELOPMENT",
-    "categoryMobile": "MOBILE APP",
-    "categoryDesign": "DESIGN",
-    "name": "[Project name]",
-    "description": "[One line about what you built and the result.]"
-  },
-  "achievements": {
-    "eyebrow": "ACHIEVEMENTS",
-    "title": "Certificates, awards and papers",
-    "description": "The training and recognition behind our work.",
-    "certificate": "CERTIFICATE",
-    "award": "AWARD",
-    "paper": "PAPER",
-    "titlePlaceholder": "[Certificate or document title]",
-    "organizationPlaceholder": "[Issuing organization]",
-    "yearPlaceholder": "[Year]",
-    "viewCertificate": "View certificate",
-    "viewDocument": "View document"
-  },
-  "testimonies": {
-    "eyebrow": "TESTIMONIES",
-    "title": "What clients say",
-    "quotePlaceholder": "[Paste a real client testimony here.]",
-    "clientPlaceholder": "[Client name]",
-    "rolePlaceholder": "[Role, company]"
-  },
-  "blog": {
-    "eyebrow": "BLOG",
-    "title": "Tips and updates",
-    "viewAll": "View all posts",
-    "datePlaceholder": "[Date]",
-    "categoryPlaceholder": "[Category]",
-    "titlePlaceholder": "[Blog post title]",
-    "descriptionPlaceholder": "[Two lines summarising the post.]",
-    "readMore": "Read more"
-  },
-  "booking": {
-    "eyebrow": "BOOK A MEETING",
-    "title": "Let us talk about your project",
-    "description": "Fill in the form and we will reply by email to confirm your appointment.",
-    "name": "Full name",
-    "email": "Email",
-    "phone": "Phone",
-    "service": "Service",
-    "date": "Preferred date",
-    "timeZone": "Time zone",
-    "message": "Message",
-    "send": "Send booking request",
-    "privacy": "Your information will only be used to respond to your booking request.",
-    "success": "Your booking request has been sent successfully.",
-    "error": "Something went wrong. Please try again.",
-    "rwanda": "Rwanda CAT (UTC+2)",
-    "liberia": "Liberia GMT (UTC+0)",
-    "other": "Other"
-  },
-  "footer": {
-    "description": "Smart digital solutions for growing businesses.",
-    "quickLinks": "Quick links",
-    "followUs": "Follow us",
-    "copyright": "© Nexa Solution Hub. All rights reserved."
-  },
-  "common": {
-    "loading": "Loading...",
-    "english": "English",
-    "french": "French",
-    "kinyarwanda": "Kinyarwanda"
+  "sections": {
+    "learnMore": "Learn more",
+    "services": {
+      "eyebrow": "What we do",
+      "title": "Services built around your goals",
+      "items": [
+        {"title":"Web development","description":"Fast, accessible, and responsive websites designed around your customers and business objectives."},
+        {"title":"Brand and design","description":"Clear visual identities and practical design systems that help your organization stand out."},
+        {"title":"Digital strategy","description":"Focused guidance, automation, and digital workflows that improve how your team works."}
+      ]
+    },
+    "projects": {
+      "eyebrow": "Selected work",
+      "title": "Projects made for real impact",
+      "link":"View all projects",
+      "items":[
+        {"title":"Business growth platform","category":"Web platform","mark":"N","theme":"blue"},
+        {"title":"Digital brand system","category":"Brand design","mark":"B","theme":"navy"},
+        {"title":"Operations dashboard","category":"Digital product","mark":"D","theme":"light"}
+      ]
+    },
+    "achievements": {
+      "projects":"Projects delivered",
+      "satisfaction":"Client satisfaction",
+      "partners":"Long-term partners"
+    },
+    "blog": {
+      "eyebrow":"Insights",
+      "title":"Ideas for smarter growth",
+      "items":[
+        {"type":"Strategy","title":"A practical approach to digital growth","description":"How to turn a strong idea into a clear online experience."},
+        {"type":"Design","title":"What makes a website easy to trust","description":"The design details that help customers feel confident."},
+        {"type":"Technology","title":"Build systems that scale with your team","description":"Simple technology choices that support long-term growth."}
+      ]
+    },
+    "booking": {
+      "eyebrow":"Start a project",
+      "title":"Let’s build something useful",
+      "description":"Tell us about your goal and we will help you identify the right next step.",
+      "name":"Your name",
+      "email":"Email address",
+      "message":"What would you like to build?",
+      "submit":"Send enquiry",
+      "success":"Thank you. Your enquiry is ready and we will be in touch."
+    }
   }
 }
